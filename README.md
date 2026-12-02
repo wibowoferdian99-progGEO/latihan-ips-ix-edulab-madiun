@@ -1,27 +1,49 @@
-# Bahan Ajar SAS IPS Kelas IX — Edulab Cabang Madiun
+# Bahan Ajar SAS IPS Kelas IX, Edulab Cabang Madiun
 
-Semester 5 · Tahun ajaran 2026/2027. Edisi revisi berdasarkan tiga gambar: silabus lengkap, kisi-kisi SAS, dan 24 butir batasan materi sekolah. Penjelasan merupakan pengembangan pedagogis; halaman buku dan PPT sekolah yang dirujuk dalam gambar tidak disediakan.
+Semester 5 · Tahun ajaran 2026/2027. Edisi ini telah diselaraskan kembali dengan 24 butir **Batasan Materi Ulangan Semester 5 Mapel IPS** yang disampaikan sekolah.
 
-## Fitur
-- 60 pilihan ganda dengan 49 soal berbasis studi kasus, 15 isian singkat, dan 10 esai dengan 9 esai berbasis studi kasus. Tingkat kesulitan dibuat campuran: mudah, sedang, dan menantang. Pembahasan pilihan ganda, contoh jawaban, serta rubrik esai tetap tersedia; Bab 3 termasuk prioritas SAS dalam filter.
-- 13 topik rangkuman (pengertian, sebab-akibat, contoh, dan pembeda konsep); linimasa Orde Lama–Reformasi, Trilogi Pembangunan, redistribusi, IPM, diagram alur, anggaran dan 17 SDGs.
-- 109 kartu Buku Saku: petunjuk soal → konsep → alasan mengapa tepat. Pencarian, filter, palet empat kelompok topik.
-- Daftar 24 batasan sekolah di beranda menaut ke rangkuman yang sesuai.
-- Atlas negara/benua: label bahasa Indonesia adaptif, zoom 1–48×, tombol +/−/reset, scroll mouse, drag, pinch, pencarian, outline negara atau benua, profil benua. Indonesia pilihan awal. 177 poligon dan 29 titik lokasi negara kecil. Label yang bertabrakan disembunyikan. Sumber batas Natural Earth 1:110 juta, domain publik; titik lokasi perkiraan untuk negara mikro, bukan batas negara. Batas resolusi tinggi tidak dibundel karena unduhan tidak tersedia. Batam dan pulau kecil lain mungkin tidak tergambar. Batas untuk konteks belajar, bukan rujukan hukum. Tidak perlu API atau internet untuk memakai atlas.
-- PG dan isian diperiksa otomatis (isian berdasarkan variasi kunci). Filter latihan mendukung tingkat kesulitan. Studi kasus ditampilkan terpisah dari pertanyaan agar siswa dapat membaca konteks terlebih dahulu. Esai dilengkapi contoh jawaban dan rubrik penilaian mandiri. Progres browser lokal; tidak ada dashboard guru atau data dikirim ke server.
+## Komposisi pembelajaran
+
+- **8 kelompok rangkuman** yang mencakup seluruh 24 batasan materi.
+- **76 kartu Buku Saku**, berisi petunjuk soal, konsep, dan alasan atau penjelasan.
+- **85 soal latihan**: 60 pilihan ganda, 15 isian singkat, dan 10 esai.
+- **53 pilihan ganda berbasis studi kasus** dan **10 esai dengan konteks kasus**, disertai pembahasan, contoh jawaban, serta rubrik penilaian mandiri.
+- Tingkat kesulitan campuran: mudah, sedang, dan menantang.
+- Progres latihan disimpan di browser/perangkat siswa. Tidak ada dashboard guru atau data jawaban yang dikirim ke server.
+
+## Delapan kelompok materi
+
+1. **Perubahan sosial dan modernisasi**: pengertian, bentuk dan contoh perubahan sosial, faktor pendorong dan penghambat modernisasi, ciri-ciri modernisasi, serta dampak positif dan negatifnya terhadap perubahan sosial budaya.
+2. **Globalisasi**: pengertian, dampak positif dan negatif, serta contoh globalisasi dalam aspek ekonomi dan ilmu pengetahuan dan teknologi.
+3. **Kearifan lokal masyarakat Nusantara**: pengertian, contoh, fungsi, dan pelestarian kearifan lokal.
+4. **Sejarah uang dan lembaga keuangan**: barter, uang barang, uang, syarat uang, pengertian dan fungsi bank, serta pegadaian dan asuransi sebagai lembaga keuangan nonbank.
+5. **Masyarakat digital dan perdagangan**: ciri masyarakat digital/jaringan, prinsip respect, educate, protect, serta dampak teknologi terhadap aktivitas perdagangan.
+6. **Literasi finansial**: cakupan, pengelolaan keuangan sederhana, dan manfaat literasi finansial.
+7. **Pembangunan nasional dan Orde Lama**: tujuan pembangunan nasional, karakteristik awal kemerdekaan, sistem pemerintahan, dan keberhasilan Orde Lama.
+8. **Orde Baru dan Reformasi**: keberhasilan pembangunan, Repelita, Trilogi Pembangunan, program unggulan Orde Baru, pertumbuhan ekonomi, redistribusi pendapatan, serta pemerintahan B.J. Habibie.
+
+## Penyesuaian terhadap batasan materi sekolah
+
+Materi yang sebelumnya berada di luar 24 butir batasan, seperti ketergantungan antarruang, ekonomi kreatif dan pasar bebas, kerja sama internasional/SDGs, serta persebaran benua, telah dikeluarkan dari rangkuman, Buku Saku, dan bank soal utama. Butir soal yang sebelumnya membahas materi tersebut telah diganti dengan soal yang sesuai cakupan pembangunan nasional, Orde Lama, Orde Baru, dan Reformasi.
+
+## Berkas repository
+
+- `index.html`: halaman pemuat aplikasi.
+- `data.js`: rangkuman, Buku Saku, dan bank soal.
+- `app.js`: navigasi, filter, pemeriksaan jawaban, progres, dan rubrik esai.
+- `map.js`: modul visual peta pendukung yang tidak lagi menjadi bagian rangkuman ujian kelas IX.
+- `.nojekyll`: penanda publikasi GitHub Pages.
 
 ## Publikasi GitHub Pages
-1. Buat repository baru `latihan-ips-ix` (public), terpisah dari kelas XII. Jika repository kelas IX sudah dibuat, gunakan yang itu.
-2. Ekstrak ZIP dan unggah isi folder langsung ke root repository: `index.html`, `data.js`, `map.js`, `app.js`, `README.md`, dan `.nojekyll`. File dengan nama sama dapat menggantikan versi lama. File `.nojekyll` tersembunyi di Finder (Command + Shift + titik).
-3. Commit ke main. Jika Pages belum aktif, buka Settings → Pages → Deploy from a branch → main → /(root) → Save. Bila Pages sudah aktif, tidak perlu pengaturan lagi.
-4. Buka URL Pages setelah deployment sukses. Hard refresh bila masih memakai cache lama.
 
-## Sumber tambahan
-- Bank Indonesia, instrumen pembayaran dan QRIS: https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/instrumen/default.aspx dan https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx
-- Bappenas, tujuan nasional dan perencanaan: https://www.bappenas.go.id/pages/konsultasi-publik-rancangan-rencana-kerja-pemerintah-tahun-2027
-- Sekretariat Negara, reformasi B.J. Habibie: https://setneg.go.id/baca/index/buka_habibie_democracy_forum_wapres_sebut_bj_habibie_sebagai_pemimpin_transformatif_peletak_dasar_demokrasi
-- ASEAN: https://asean.org/ ; SDGs: https://sdgs.un.org/goals
-- Natural Earth: https://www.naturalearthdata.com/about/terms-of-use/
+1. Buka tab **Settings** pada repository.
+2. Pilih **Pages** pada menu samping.
+3. Pada **Build and deployment**, pilih **Deploy from a branch**.
+4. Pilih branch **main** dan folder **/(root)**, kemudian klik **Save**.
+5. Buka URL Pages setelah deployment selesai. Lakukan hard refresh jika browser masih menampilkan versi lama.
 
-## Pemeriksaan
-Chromium desktop dan emulasi HP: 13 rangkuman, 109 kartu, filter kuis, PG/isian/esai, pencarian Singapura, klik/tap India, outline benua, reset zoom, drag, dan pinch. Pengujian bukan verifikasi situs GitHub Pages live.
+## Catatan progres siswa
+
+Karena materi dan urutan bank soal diperbarui, kunci penyimpanan progres browser dinaikkan ke versi baru. Progres latihan dari versi sebelumnya tidak dimuat ke versi ini, sehingga siswa memulai latihan berdasarkan bank soal yang sudah diselaraskan dengan batasan terbaru.
+
+Materi dan soal dikembangkan untuk pembelajaran serta latihan prediksi, bukan naskah ujian resmi. Guru atau tutor tetap dapat meninjau redaksi dan kedalaman pembahasan sesuai kebutuhan kelas.
