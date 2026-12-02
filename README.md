@@ -47,3 +47,12 @@ Materi yang sebelumnya berada di luar 24 butir batasan, seperti ketergantungan a
 Karena materi dan urutan bank soal diperbarui, kunci penyimpanan progres browser dinaikkan ke versi baru. Progres latihan dari versi sebelumnya tidak dimuat ke versi ini, sehingga siswa memulai latihan berdasarkan bank soal yang sudah diselaraskan dengan batasan terbaru.
 
 Materi dan soal dikembangkan untuk pembelajaran serta latihan prediksi, bukan naskah ujian resmi. Guru atau tutor tetap dapat meninjau redaksi dan kedalaman pembahasan sesuai kebutuhan kelas.
+
+
+## Referensi sejarah dan pembangunan
+
+- Komisi Pemilihan Umum, *Sejarah Pemilihan Umum Republik Indonesia*, untuk konteks Pemilu 1955 dan Pemilu 1999: https://www.kpu.go.id/koleksigambar/1_OK_-_SEJARAH_PEMILU_1-5.pdf
+- Dewan Pers, *Laporan Dewan Pers 2023*, untuk konteks kebebasan pers dan Undang-Undang Nomor 40 Tahun 1999 tentang Pers pada masa transisi Reformasi: https://www.dewanpers.or.id/assets/documents/laporan/5_Lap_DP_2023_full.pdf
+- Kementerian Keuangan, *Nota Keuangan dan RAPBN 1990/1991*, untuk konteks Repelita, Trilogi Pembangunan, dan swasembada pangan: https://media.kemenkeu.go.id/getmedia/07e3c9f6-3709-4152-8b81-a75d19a2dba8/apbn-1990-1991.pdf
+- Kementerian Pertanian, inventaris arsip pembangunan pertanian, untuk contoh program pertanian pada masa Repelita: https://kikp-pertanian.id/antiquariat/uploaded_files/temporary/DigitalCollection/ZGI2NGQwOTE5MjVmMjIxYWM3ZGIyMjgyYjY5MTNjZWZmNTE2NTAxOQ%3D%3D.pdf
+- Kementerian PPN/Bappenas, katalog dokumen Repelita: https://komens.bappenas.go.id/program-bappenas/
