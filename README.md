@@ -3,12 +3,12 @@
 Semester 5 · Tahun ajaran 2026/2027. Edisi revisi berdasarkan tiga gambar: silabus lengkap, kisi-kisi SAS, dan 24 butir batasan materi sekolah. Penjelasan merupakan pengembangan pedagogis; halaman buku dan PPT sekolah yang dirujuk dalam gambar tidak disediakan.
 
 ## Fitur
-- 60 pilihan ganda, 15 isian singkat, 10 esai. Bank soal sebelumnya dipertahankan utuh; Bab 3 sekarang juga termasuk prioritas SAS dalam filter.
+- 60 pilihan ganda dengan 49 soal berbasis studi kasus, 15 isian singkat, dan 10 esai dengan 9 esai berbasis studi kasus. Tingkat kesulitan dibuat campuran: mudah, sedang, dan menantang. Pembahasan pilihan ganda, contoh jawaban, serta rubrik esai tetap tersedia; Bab 3 termasuk prioritas SAS dalam filter.
 - 13 topik rangkuman (pengertian, sebab-akibat, contoh, dan pembeda konsep); linimasa Orde Lama–Reformasi, Trilogi Pembangunan, redistribusi, IPM, diagram alur, anggaran dan 17 SDGs.
 - 109 kartu Buku Saku: petunjuk soal → konsep → alasan mengapa tepat. Pencarian, filter, palet empat kelompok topik.
 - Daftar 24 batasan sekolah di beranda menaut ke rangkuman yang sesuai.
 - Atlas negara/benua: label bahasa Indonesia adaptif, zoom 1–48×, tombol +/−/reset, scroll mouse, drag, pinch, pencarian, outline negara atau benua, profil benua. Indonesia pilihan awal. 177 poligon dan 29 titik lokasi negara kecil. Label yang bertabrakan disembunyikan. Sumber batas Natural Earth 1:110 juta, domain publik; titik lokasi perkiraan untuk negara mikro, bukan batas negara. Batas resolusi tinggi tidak dibundel karena unduhan tidak tersedia. Batam dan pulau kecil lain mungkin tidak tergambar. Batas untuk konteks belajar, bukan rujukan hukum. Tidak perlu API atau internet untuk memakai atlas.
-- PG dan isian diperiksa otomatis (isian berdasarkan variasi kunci). Esai dengan contoh dan rubrik penilaian mandiri. Progres browser lokal; tidak ada dashboard guru atau data dikirim ke server.
+- PG dan isian diperiksa otomatis (isian berdasarkan variasi kunci). Filter latihan mendukung tingkat kesulitan. Studi kasus ditampilkan terpisah dari pertanyaan agar siswa dapat membaca konteks terlebih dahulu. Esai dilengkapi contoh jawaban dan rubrik penilaian mandiri. Progres browser lokal; tidak ada dashboard guru atau data dikirim ke server.
 
 ## Publikasi GitHub Pages
 1. Buat repository baru `latihan-ips-ix` (public), terpisah dari kelas XII. Jika repository kelas IX sudah dibuat, gunakan yang itu.
